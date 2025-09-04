@@ -1,0 +1,248 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+#bg-video img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+.main-box .sidebar-menu {
+    position: relative;
+    height: 100vh;
+    width: 280px;
+    left: -280px;
+    background: rgba(255, 255, 255, 0.1);
+    position: fixed;
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+}
+.sidebar-menu .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 60px;
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+}
+.sidebar-menu .logo a{
+    color: #fff;
+    font-size: 25px;
+    font-weight: 500;
+    position: static;
+    left: 50px;
+    line-height: 60px;
+    text-decoration: none;
+}
+.sidebar-menu .menu {
+    position: absolute;
+    top: 80px;
+    width: 100%;
+}
+.sidebar-menu .menu li{
+    margin-top: 6px;
+    padding: 14px 20px;
+}
+.sidebar-menu .menu i{
+    color: #fff;
+    font-size: 20px;
+    padding-right: 8px;
+}
+.sidebar-menu .menu a{
+    color: #fff;
+    text-decoration: none;
+}
+.sidebar-menu .menu li:hover{
+    border-left: 1px solid #fff;
+    box-shadow: 0 0 4px rgba(255, 255, 255, 0.5);
+}
+.sidebar-menu .social-media{
+    position: absolute;
+    left: 50%;
+    bottom: 20px;
+    transform: translate(-50%);
+    cursor: pointer;
+}
+.social-media i{
+    padding: 0 5px;
+    color: #fff;
+    opacity: 0.6;
+    font-size: 18px;
+}
+.social-media i:hover{
+    opacity: 1;
+    transition: all 0.2s linear;
+}
+#check{
+    display: none;
+}
+.main-box .btn-one i{
+    color: #fff;
+    font-size: 30px;
+    font-weight: 700;
+    position: absolute;
+    left: 18px;
+    transition: all 0.3s linear;
+}
+.main-box .btn-two i{
+    font-size: 25px;
+    line-height: 60px;
+    position: absolute;
+    left: 240px;
+    color: #fff;
+    cursor: pointer;
+    opacity: 0;
+    transition: all 0.3s linear;
+}
+.btn-one i:hover{
+    font-size: 29px;
+}
+.btn-one i:hover{
+    font-size: 24px;
+}
+#check:checked ~.sidebar-menu{
+    left: 0px;
+    transition: all 0.3s linear;
+}
+#check:checked ~.btn-one i{
+    opacity: 0;
+}
+#check:checked ~.btn-two i{
+    opacity: 100;
+    transition: all 0.3s linear;
+}
+
+
+
+.profile-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 400px;
+    width: 100%;
+    background: white;
+    box-shadow: 0 0px 20px white;
+    border-radius: 24px;
+    padding: 25px;
+    position: relative;
+
+}
+.profile-card::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 24px 24px 0 0;
+    height: 36%;
+    width: 100%;
+    background-color: #465A5E;
+}
+.image {
+    position: relative;
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: #13678A;
+    justify-content: center;
+    align-items: center;
+    padding: px;
+    display: flex;
+    margin-bottom: 10px;
+}
+.image .profile-img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid white;
+}
+.profile-card .text-data{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #333;
+}
+.text-data .name{
+    font-size: 22px;
+    font-weight: 500;
+}
+.text-data .job{
+    font-size: 15px;
+    font-weight: 400;
+}
+.profile-card .media-button{
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+}
+.media-button .link{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    height: 34px;
+    width: 34px;
+    border-radius: 50%;
+    margin: 0 8px;
+    background-color: #465A5E;
+    text-decoration: none;
+}
+.media-button .link:hover{
+        background-color: white;
+    color: black;
+    border: 2px solid;
+}
+.profile-card .buttons{
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+}
+.buttons .button{
+    font-weight: 400;
+    font-size: 14px;
+    color: white;
+    border: none;
+    border-radius: 24px;
+    margin: 0 10px;
+    padding: 8px 24px;
+    background-color: #465A5E;
+    cursor: pointer;
+    transition: all 0.3s ease;   
+}
+.buttons .button:hover{
+    background-color: white;
+    color: black;
+    border: 2px solid;
+}
+.profile-card .analytics{
+    justify-content: center;
+    align-items: center;
+    margin-top: 25px;
+    display: flex;
+}
+.analytics .data{
+    display: flex;
+    align-items: center;
+    color: black;
+    padding: 0 20px;
+    border-right: 2px solid black;
+}
+.data i{
+    font-size: 18px;
+    margin-right: 6px;
+}
+.data:last-child{
+    border-right: none;
+}
+.portfolio{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+}
